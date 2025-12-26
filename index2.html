@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 5</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <style>
+        a {
+            width: 30px;
+            height: 260px;
+            gap: 5px;
+            border-radius: 40px;
+        }
+
+        #pagination-ul {
+            display: flex;
+            flex-direction: column;
+            margin-left: 10px;
+            margin-top: 10px;
+        }
+
+        body {
+            display: flex;
+        }
+
+        h1 {
+            margin-left: 20px;
+        }
+        #BOX-1{
+            transition: background-color 1s ease-in-out;
+        }
+        #BOX-1:hover{
+            background-color: rgb(122, 150, 209);
+        }
+        #BOX-3{
+            transition: background-color 1s ease-in-out;
+        }
+        #BOX-3:hover{
+            background-color: rgb(122, 150, 209);
+        }
+    </style>
+</head>
+
+<body class="bg-danger">
+    <ul id="pagination-ul" class="pagination">
+        <li class="page-item"><a id="BOX-1" class="page-link" href="index.html"></a></li><br>
+        <li class="page-item"><a id="BOX-2" class="page-link bg-primary border-primary" href="#"></a></li><br>
+        <li class="page-item"><a id="BOX-3" class="page-link" href="index3.html"></a></li>
+    </ul>
+    <div>
+        <h1 class="display-1 text-light"><b>Custom Paginations </b></h1>
+        <br><br><br>
+        <h1 class="display-1 text-light"><b>Page 2</b></h1>
+    </div>
+
+</body>
+
+</html>
